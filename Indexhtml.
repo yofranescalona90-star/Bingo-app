@@ -448,3 +448,4 @@
       const vendidos = delBloque.filter((c) => c.estado === "pagado").length;
       const pozo = vendidos * Number(b.precio_carton || 0);
       const premio = Math.round((pozo * Number(b.porcentaje_premio || 7
+      render.,
